@@ -47,8 +47,8 @@ python blink_morse.py
 ## Controls
 
 - *Hold eyes shut for 2 seconds:* wake up or go to sleep
-- *Quick blink:* dot
-- *Long blink (about 1 second):* dash
+- *Quick blink: dot
+- *Long blink (about 1 second): dash
 - *Keep eyes open about 1.5 seconds:* finish a letter
 - *Keep eyes open about 3 seconds:* add a space
 - *c:* clear the text
