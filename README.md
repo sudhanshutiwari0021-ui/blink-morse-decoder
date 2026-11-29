@@ -6,8 +6,7 @@ Eye-blink to Morse code decoder using Python, OpenCV and MediaPipe.
 
 ## What it does
 
-A camera watches your eyes. A quick blink is a Morse *dot, and a long blink is a **dash*. The program turns the pattern into letters.
-
+A camera watches your eyes. A quick blink is a Morse dot, and a long blink is a dash. The program turns the pattern into letters.
 ## How it works
 
 1. OpenCV reads video from the webcam.
